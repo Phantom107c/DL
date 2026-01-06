@@ -1,0 +1,17 @@
+#  bar:
+import matplotlib.pyplot as plt
+import numpy as np
+
+categories=['A','B','C','D']
+values=[10,20,15,25]
+colors=['skyblue','lightgreen','orange','pink']
+
+plt.figure(figsize=(8,6))
+bars=plt.bar(categories,values,color=colors,edgecolor='black')
+
+plt.title('bar chart example',fontsize=16,fontweight='bold')
+plt.xlabel('categories',fontsize=14)
+plt.ylabel('values',fontsize=14)
+plt.grid(axis='y',linestyle='--',alpha=0.7)
+plt.legend(bars,categories,title='Categories',loc='upper right')
+plt.show()
